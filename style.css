@@ -7,6 +7,7 @@
 body{
     overflow:hidden;
     font-family:"Microsoft JhengHei",sans-serif;
+    background:#050816;
 }
 
 #landing{
@@ -15,9 +16,9 @@ body{
     height:100%;
     background:linear-gradient(
         135deg,
-        #ffd6e8,
-        #d9f4ff,
-        #f3ddff
+        #050816,
+        #0f172a,
+        #1e1b4b
     );
 
     display:flex;
@@ -27,39 +28,62 @@ body{
 }
 
 .card{
-    background:white;
+    background:rgba(20,20,40,0.95);
+
+    border:2px solid #7c3aed;
+
     padding:40px;
-    border-radius:25px;
+
+    border-radius:20px;
+
+    width:420px;
+
     text-align:center;
-    box-shadow:0 10px 30px rgba(0,0,0,0.1);
-    width:400px;
+
+    box-shadow:
+    0 0 20px #7c3aed,
+    0 0 40px #7c3aed;
 }
 
 .card h1{
-    color:#ff8db3;
+    color:#c084fc;
     margin-bottom:20px;
 }
 
 .card p{
+    color:white;
     margin-bottom:15px;
 }
 
 .card ul{
     text-align:left;
-    margin:20px 0;
+    color:#ddd;
     line-height:2;
+    margin:20px 0;
 }
 
 .card button{
-    background:#ffb6d9;
-    border:none;
-    padding:12px 25px;
-    border-radius:30px;
+
+    background:#7c3aed;
     color:white;
+
+    border:none;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
     cursor:pointer;
+
     font-size:16px;
+
+    transition:0.3s;
 }
 
 .card button:hover{
-    transform:scale(1.05);
+
+    transform:scale(1.08);
+
+    box-shadow:
+    0 0 15px #c084fc;
 }
